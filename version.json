@@ -1,6 +1,1 @@
-{
-  "versionCode": 16,
-  "versionName": "2.2",
-  "apkUrl": "qimu-journal.apk",
-  "note": "日历新增农历日期显示"
-}
+{"versionCode": 17, "versionName": "2.3", "apkUrl": "qimu-journal.apk", "note": "空日期不再弹出事件速览"}
