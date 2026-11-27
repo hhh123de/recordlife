@@ -1,1 +1,6 @@
-{"versionCode": 16, "versionName": "2.2", "apkUrl": "android-build/qimu-journal.apk", "note": "日历新增农历日期显示"}
+{
+  "versionCode": 16,
+  "versionName": "2.2",
+  "apkUrl": "qimu-journal.apk",
+  "note": "日历新增农历日期显示"
+}
